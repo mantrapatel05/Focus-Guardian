@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FocusGuardian 🧠</title>
+  <link rel="stylesheet" href="focus.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+  <div class="container">
+    <h1 class="heading"> Focus Guardian</h1>
+    <p class="quote" id="quote"></p>
+    
+    <div class="timer" id="timer">
+      <span id="minutes">25</span>:<span id="seconds">00</span>
+    </div>
+    <p id="statusText">Focus Mode</p>
+
+    <div class="controls">
+      <button id="startBtn" class="btn">Start</button>
+      <button id="pauseBtn" class="btn">Pause</button>
+      <button id="resetBtn" class="btn">Reset</button>
+    </div>
+
+    <div class="stats">
+      <h2> Today's Stats</h2>
+      <p id="sessionCount">Sessions Completed: 0</p>
+      <p id="totalFocusTime">Total Focus Time: 0 min</p>
+      <canvas id="weeklyChart" width="300" height="150"></canvas>
+    </div>
+
+    <audio id="dingSound" src="ding-sound-effect_2.mp3" preload="auto"></audio>
+
+  </div>
+
+  <script src="focus.js"></script>
+</body>
+</html>
